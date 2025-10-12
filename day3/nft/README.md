@@ -3,6 +3,7 @@
 ## 📖 Overview
 
 NFT module adalah contoh implementasi **Non-Fungible Token** di Sui blockchain dengan:
+
 - ✅ **Display Standard** - Metadata untuk wallet & explorer
 - ✅ **Creator Field** - Track pembuat NFT
 - ✅ **Mint & Burn** - Create dan destroy NFT
@@ -23,6 +24,7 @@ Peserta diharapkan **membangun project** dengan code dari README ini. 😃
 ## 📋 Prerequisites
 
 Pastikan sudah menyelesaikan **INSTALLATION.md** di root folder:
+
 - ✅ Sui CLI terinstall
 - ✅ Wallet setup & punya testnet SUI
 
@@ -172,13 +174,15 @@ public struct NFT has key, store {
 ```
 
 **Fields:**
+
 - `id`: Unique identifier (setiap NFT berbeda)
-- `name`: Nama NFT 
+- `name`: Nama NFT
 - `description`: Deskripsi NFT
 - `image_url`: URL gambar NFT (bisa IPFS/HTTP)
-- `creator`: Address pembuat NFT 
+- `creator`: Address pembuat NFT
 
 **Abilities:**
+
 - `has key`: Bisa disimpan di storage
 - `has store`: Bisa ditransfer antar address
 
@@ -189,6 +193,7 @@ fun init(witness: NFT_MODULE, ctx: &mut TxContext)
 ```
 
 **Penjelasan:**
+
 - **Display Standard**: Metadata untuk wallet/explorer
 - **Template system**: `{name}` akan diganti dengan actual value
 - **Publisher**: Capability untuk manage package
@@ -225,6 +230,7 @@ sui move build
 ```
 
 **Expected Output:**
+
 ```
 INCLUDING DEPENDENCY Sui
 INCLUDING DEPENDENCY MoveStdlib
@@ -240,6 +246,7 @@ sui client publish
 ```
 
 **⚠️ PENTING - Simpan Output Ini:**
+
 ```
 ╭─────────────────────────────────────────────────────╮
 │ Published Objects                                   │
@@ -249,6 +256,7 @@ sui client publish
 ```
 
 Dari output, catat:
+
 1. **Package ID**: `0xabcd1234...`
 
 **Copy Package ID ke notepad/notes!**
@@ -272,10 +280,10 @@ sui client call \
 ```
 
 **💡 Tips URL Gambar (Free):**
+
 - Picsum (random): `https://picsum.photos/400/400`
-- Placeholder: `https://via.placeholder.com/400`
 - Robohash: `https://robohash.org/sui-nft.png`
-- Upload ke Pinata/Imgur lalu copy link
+- Upload ke `https://pinata.cloud` (Pinata) / `https://imgur.com` (Imgur) lalu copy link
 
 **Simpan NFT Object ID dari output!**
 
@@ -285,11 +293,12 @@ sui client call \
 # Lihat details NFT
 sui client object <NFT_OBJECT_ID>
 
-# Atau dengan JSON format untuk better readability
+# Atau dengan JSON format untuk better readability (`jq` tool) (install dulu `jq` di PC Anda)
 sui client object <NFT_OBJECT_ID> --json | jq '.content.fields'
 ```
 
 **Expected Output (fields):**
+
 ```json
 {
   "creator": "0x...",
@@ -311,9 +320,9 @@ sui client call \
   --module nft_module \
   --function mint \
   --args \
-    "Cosmic Cat #1" \
-    "The first cosmic cat" \
-    "https://picsum.photos/400/400?random=1"
+    "Name of the NFT" \
+    "Description of the NFT" \
+    "https://picsum.photos/400/400"
 
 # NFT #2
 sui client call \
@@ -321,9 +330,9 @@ sui client call \
   --module nft_module \
   --function mint \
   --args \
-    "Cosmic Cat #2" \
-    "The second cosmic cat" \
-    "https://picsum.photos/400/400?random=2"
+    "Name of the NFT" \
+    "Description of the NFT" \
+    "https://picsum.photos/400/400"
 
 # NFT #3
 sui client call \
@@ -331,20 +340,16 @@ sui client call \
   --module nft_module \
   --function mint \
   --args \
-    "Cosmic Cat #3" \
-    "The third cosmic cat" \
-    "https://picsum.photos/400/400?random=3"
+    "Name of the NFT" \
+    "Description of the NFT" \
+    "https://picsum.photos/400/400"
 ```
 
 ### 6.4 List All Your NFTs
 
-```bash
 # Lihat semua NFT yang Anda miliki
-sui client objects
-```
 
-**Check di Explorer untuk detail lengkap:**
-1. Buka https://suiscan.xyz/testnet
+1. Buka `https://suiscan.xyz/testnet`
 2. Paste **address wallet Anda** di search bar lalu lihat account.
 3. Scroll ke Assets pada Tab **"NFT"** - lihat semua NFT yang Anda miliki
 4. Klik salah satu NFT untuk detail:
@@ -378,16 +383,6 @@ sui client transfer \
 
 **Contoh recipient address:** Second wallet / teman di sebelah!
 
-### 6.7 View di Explorer
-
-1. Buka https://suiscan.xyz/testnet
-2. Paste **NFT Object ID**
-3. Lihat:
-   - NFT metadata (name, description, image)
-   - Creator address
-   - Transfer history
-   - Current owner
-
 ---
 
 ## ✅ NFT Contract Checklist
@@ -406,20 +401,24 @@ sui client transfer \
 # 🔧 Troubleshooting
 
 ### Error: "Invalid URL"
+
 - **Solusi**: Pastikan URL dimulai dengan `http://` atau `https://`
 - Test URL di browser dulu sebelum mint
 
 ### NFT tidak muncul di wallet
+
 - **Solusi**:
   - Tunggu 10-20 detik (indexing delay)
   - Refresh wallet
   - Pastikan Display object sudah di-setup (cek saat deploy)
 
 ### Error: "Package not found"
+
 - **Solusi**: Verify Package ID benar
 - Copy ulang dari terminal saat deploy
 
 ### Error saat transfer
+
 - **Solusi**:
   - Pastikan Anda adalah owner NFT
   - Verify recipient address valid (harus 0x... format)
@@ -429,6 +428,7 @@ sui client transfer \
 # 💡 Concepts Learned
 
 ## Sui Move Concepts
+
 - ✅ **Non-Fungible Token** - Setiap NFT unik
 - ✅ **Display Standard** - Metadata untuk wallet/explorer
 - ✅ **Publisher Capability** - Package management
@@ -440,15 +440,18 @@ sui client transfer \
 # 🎨 Challenge (Opsional)
 
 ### Level 1: Basic
-1. Mint NFT dengan gambar Anda sendiri (upload ke Imgur)
+
+1. Mint NFT dengan gambar Anda sendiri (upload ke Imgur/Pinata)
 2. Transfer NFT ke teman
 3. View NFT di https://suiscan.xyz
 
 ### Level 2: Intermediate
+
 4. Tambah field `edition: u64` untuk numbering
 5. Mint 10 NFTs dengan loop di CLI
 
 ### Level 3: Advanced
+
 6. Tambah `update_description()` - hanya creator yang bisa
 7. Tambah royalty system untuk transfer
 8. Buat collection system dengan Collection struct
