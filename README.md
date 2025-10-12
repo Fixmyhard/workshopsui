@@ -11,8 +11,8 @@ Workshop lengkap untuk belajar **Sui Move** development dari dasar hingga membua
 - [Workshop Structure](#-workshop-structure)
 - [Quick Start](#-quick-start)
 - [Day 1: Counter dApp](#-day-1-counter-dapp)
-- [Day 2: Coin & NFT](#-day-2-coin--nft)
-- [Day 3: ---]()
+- [Day 2: Coin (Fungible Token)](#-day-2-coin-fungible-token)
+- [Day 3: NFT (Non-Fungible Token)](#-day-3-nft-non-fungible-token)
 - [Resources](#-resources)
 
 ---
@@ -71,19 +71,20 @@ sui-workshop-batch-3/
 │       │   └── package.json
 │       └── README.md        # Tutorial lengkap
 │
-└── day2/                    # 📗 Day 2: Coin & NFT
-    ├── coin/                # Fungible Token
-    │   ├── contract/
-    │   │   ├── sources/coin.move
-    │   │   ├── tests/coin_tests.move
-    │   │   └── Move.toml
-    │   ├── ui/
-    │   │   ├── src/
-    │   │   ├── .env.example
-    │   │   └── README.md
-    │   └── README.md
-    │
-    └── nft/                 # Non-Fungible Token
+├── day2/                    # 📗 Day 2: Coin (Fungible Token)
+│   └── coin/
+│       ├── contract/
+│       │   ├── sources/coin.move
+│       │   ├── tests/coin_tests.move
+│       │   └── Move.toml
+│       ├── ui/
+│       │   ├── src/
+│       │   ├── .env.example
+│       │   └── README.md
+│       └── README.md
+│
+└── day3/                    # 📙 Day 3: NFT (Non-Fungible Token)
+    └── nft/
         ├── contract/
         │   ├── sources/nft.move
         │   ├── tests/nft_tests.move
@@ -115,13 +116,10 @@ cd ../../day2/coin
 # Baca: README.md (contract)
 # Build → Deploy → Setup UI (baca ui/README.md)
 
-# 4. Day 2 - NFT Module
-cd ../nft
+# 4. Day 3 - NFT Module
+cd ../../day3/nft
 # Baca: README.md (contract)
 # Build → Deploy → Setup UI (baca ui/README.md)
-
-# 5. Day 3 - Build Your Own!
-# Pilih challenge dari ideas di bawah
 ```
 
 ---
@@ -152,9 +150,7 @@ Fullstack dApp sederhana dengan:
 
 ---
 
-## 📗 Day 2: Coin & NFT
-
-### **Module 1: Coin (Fungible Token)** 💰
+## 📗 Day 2: Coin (Fungible Token)
 
 **What You'll Build:**
 Custom cryptocurrency dengan:
@@ -180,7 +176,7 @@ Custom cryptocurrency dengan:
 
 ---
 
-### **Module 2: NFT (Non-Fungible Token)** 🎨
+## 📙 Day 3: NFT (Non-Fungible Token)
 
 **What You'll Build:**
 NFT platform dengan:
@@ -197,17 +193,13 @@ NFT platform dengan:
 - ✅ Image URL handling
 
 **Key Files:**
-- `day2/nft/contract/sources/nft.move` (90 lines)
-- `day2/nft/ui/src/app/HomePage.tsx` (282 lines)
-- `day2/nft/README.md` (654 lines)
-- `day2/nft/ui/README.md` (256 lines)
+- `day3/nft/contract/sources/nft.move` (90 lines)
+- `day3/nft/ui/src/app/HomePage.tsx` (282 lines)
+- `day3/nft/README.md` (480 lines)
+- `day3/nft/ui/README.md` (257 lines)
 
 **Start Here:**
-📖 [day2/nft/README.md](./day2/nft/README.md)
-
----
-
-## ❓ Day 3: ---
+📖 [day3/nft/README.md](./day3/nft/README.md)
 
 ---
 
