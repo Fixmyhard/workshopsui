@@ -1,4 +1,4 @@
-# Coin (Fungible Token) - Sui Workshop Batch 3
+# Coin (Fungible Token) - Sui Workshop Unsur
 
 ## 📖 Overview
 
@@ -54,7 +54,6 @@ coin_package = "0x0"
 [dev-addresses]
 
 [dependencies]
-Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
 
 [dev-dependencies]
 ```
