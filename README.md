@@ -1,4 +1,4 @@
-# 💧 Sui Move Workshop - Batch 3
+# 💧 Sui Move Workshop - Unsur
 
 Workshop lengkap untuk belajar **Sui Move** development dari dasar hingga membuat **fullstack dApp** (smart contract + frontend).
 
@@ -10,9 +10,9 @@ Workshop lengkap untuk belajar **Sui Move** development dari dasar hingga membua
 - [Prerequisites](#-prerequisites)
 - [Workshop Structure](#-workshop-structure)
 - [Quick Start](#-quick-start)
-- [Day 1: Counter dApp](#-day-1-counter-dapp)
-- [Day 2: Coin (Fungible Token)](#-day-2-coin-fungible-token)
-- [Day 3: NFT (Non-Fungible Token)](#-day-3-nft-non-fungible-token)
+- [Challenge 1: Counter dApp](#-challenge-1-counter-dapp)
+- [Challenge 2: Coin (Fungible Token)](#-challenge-2-coin-fungible-token)
+- [Challenge 3: NFT (Non-Fungible Token)](#-challenge-3-nft-non-fungible-token)
 - [Resources](#-resources)
 
 ---
@@ -59,7 +59,7 @@ Checklist yang harus selesai:
 sui-workshop-batch-3/
 ├── INSTALLATION.md          # ⚠️ MULAI DARI SINI!
 ├── README.md                # 📖 File ini
-├── day1/                    # 📘 Day 1: Counter dApp
+├── challenge-1/             # 📘 Challenge 1: Counter dApp
 │   └── counter/
 │       ├── contract/        # Smart contract
 │       │   ├── sources/
@@ -71,7 +71,7 @@ sui-workshop-batch-3/
 │       │   └── package.json
 │       └── README.md        # Tutorial lengkap
 │
-├── day2/                    # 📗 Day 2: Coin (Fungible Token)
+├── challenge-2/             # 📗 Challenge 2: Coin (Fungible Token)
 │   └── coin/
 │       ├── contract/
 │       │   ├── sources/coin.move
@@ -83,7 +83,7 @@ sui-workshop-batch-3/
 │       │   └── README.md
 │       └── README.md
 │
-└── day3/                    # 📙 Day 3: NFT (Non-Fungible Token)
+└── challenge-3/             # 📙 Challenge 3: NFT (Non-Fungible Token)
     └── nft/
         ├── contract/
         │   ├── sources/nft.move
@@ -106,12 +106,12 @@ sui-workshop-batch-3/
 # 1. Setup environment
 # Baca & ikuti: INSTALLATION.md (30-60 menit)
 
-# 2. Day 1 - Counter dApp
-cd day1/counter
+# 2. Challenge 1 - Counter dApp
+cd challenge-1/counter
 # Baca: README.md
 # Build contract → Deploy → Build UI
 
-# 3. Day 2 - Coin Module
+# 3. Challenge 2 - Coin Module
 cd ../../day2/coin
 # Baca: README.md (contract)
 # Build → Deploy → Setup UI (baca ui/README.md)
@@ -124,7 +124,7 @@ cd ../../day3/nft
 
 ---
 
-## 📘 Day 1: Counter dApp
+## 📘 Challenge 1: Counter dApp
 
 ### **What You'll Build:**
 Fullstack dApp sederhana dengan:
@@ -141,16 +141,16 @@ Fullstack dApp sederhana dengan:
 - ✅ Custom React hooks untuk blockchain
 
 ### **Key Files:**
-- `day1/counter/contract/sources/counter.move` (61 lines)
-- `day1/counter/ui/src/App.tsx`
-- `day1/counter/README.md` (1095 lines - tutorial lengkap)
+- `challenge-1/counter/contract/sources/counter.move` (61 lines)
+- `challenge-1/counter/ui/src/App.tsx`
+- `challenge-1/counter/README.md` (1095 lines - tutorial lengkap)
 
 ### **Start Here:**
-📖 [day1/counter/README.md](./day1/counter/README.md)
+📖 [challenge-1/counter/README.md](./challenge-1/counter/README.md)
 
 ---
 
-## 📗 Day 2: Coin (Fungible Token)
+## 📗 Challenge 2: Coin (Fungible Token)
 
 **What You'll Build:**
 Custom cryptocurrency dengan:
@@ -166,17 +166,17 @@ Custom cryptocurrency dengan:
 - ✅ Coin object model (split/merge)
 
 **Key Files:**
-- `day2/coin/contract/sources/coin.move` (45 lines)
-- `day2/coin/ui/src/app/HomePage.tsx` (218 lines)
-- `day2/coin/README.md` (691 lines)
-- `day2/coin/ui/README.md` (310 lines)
+- `challenge-2/coin/contract/sources/coin.move` (45 lines)
+- `challenge-2/coin/ui/src/app/HomePage.tsx` (218 lines)
+- `challenge-2/coin/README.md` (691 lines)
+- `challenge-2/coin/ui/README.md` (310 lines)
 
 **Start Here:**
-📖 [day2/coin/README.md](./day2/coin/README.md)
+📖 [challenge-2/coin/README.md](./challenge-2/coin/README.md)
 
 ---
 
-## 📙 Day 3: NFT (Non-Fungible Token)
+## 📙 Challenge 3: NFT (Non-Fungible Token)
 
 **What You'll Build:**
 NFT platform dengan:
@@ -193,13 +193,13 @@ NFT platform dengan:
 - ✅ Image URL handling
 
 **Key Files:**
-- `day3/nft/contract/sources/nft.move` (90 lines)
-- `day3/nft/ui/src/app/HomePage.tsx` (282 lines)
-- `day3/nft/README.md` (480 lines)
-- `day3/nft/ui/README.md` (257 lines)
+- `challenge-3/nft/contract/sources/nft.move` (90 lines)
+- `challenge-3/nft/ui/src/app/HomePage.tsx` (282 lines)
+- `challenge-3/nft/README.md` (480 lines)
+- `challenge-3/nft/ui/README.md` (257 lines)
 
 **Start Here:**
-📖 [day3/nft/README.md](./day3/nft/README.md)
+📖 [challenge-3/nft/README.md](./challenge-3/nft/README.md)
 
 ---
 

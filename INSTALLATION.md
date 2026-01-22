@@ -1,4 +1,4 @@
-# 🛠️ Installation Guide - Sui Workshop Batch 3
+# 🛠️ Installation Guide - Sui Workshop Unsur
 
 Panduan setup environment untuk Sui Move development.
 
@@ -177,7 +177,13 @@ sui client new-address ed25519
 
 ---
 
-## 5️⃣ Get Testnet SUI
+## 5️⃣ Get Faucet Testnet SUI
+
+### Faucet via CLI (Recommended)
+
+```bash
+sui client faucet
+```
 
 ### Faucet via Web (Recommended)
 
@@ -364,7 +370,7 @@ jika lambat, ganti metode pakai suiup atau langsung pakai yang pre-compiled dari
 
 Setelah semua terinstall:
 
-1. ✅ Buka **day1/counter/README.md** untuk mulai coding
+1. ✅ Buka **challenge-1/counter/README.md** untuk mulai coding
 2. ✅ Follow step-by-step tutorial
 3. ✅ Build & deploy contract pertama Anda!
 
