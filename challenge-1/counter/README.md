@@ -1,4 +1,4 @@
-# Counter - Sui Workshop Batch 3
+# Counter - Sui Workshop Unsur
 
 ## 📖 Overview
 
