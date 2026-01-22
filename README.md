@@ -112,12 +112,12 @@ cd challenge-1/counter
 # Build contract → Deploy → Build UI
 
 # 3. Challenge 2 - Coin Module
-cd ../../day2/coin
+cd ../../challenge-2/coin
 # Baca: README.md (contract)
 # Build → Deploy → Setup UI (baca ui/README.md)
 
-# 4. Day 3 - NFT Module
-cd ../../day3/nft
+# 4. Challenge 3 - NFT Module
+cd ../../challenge-3/nft
 # Baca: README.md (contract)
 # Build → Deploy → Setup UI (baca ui/README.md)
 ```
@@ -140,11 +140,6 @@ Fullstack dApp sederhana dengan:
 - ✅ Frontend integration dengan `@mysten/dapp-kit`
 - ✅ Custom React hooks untuk blockchain
 
-### **Key Files:**
-- `challenge-1/counter/contract/sources/counter.move` (61 lines)
-- `challenge-1/counter/ui/src/App.tsx`
-- `challenge-1/counter/README.md` (1095 lines - tutorial lengkap)
-
 ### **Start Here:**
 📖 [challenge-1/counter/README.md](./challenge-1/counter/README.md)
 
@@ -164,12 +159,6 @@ Custom cryptocurrency dengan:
 - ✅ `coin::create_currency` standard
 - ✅ TreasuryCap capabilities
 - ✅ Coin object model (split/merge)
-
-**Key Files:**
-- `challenge-2/coin/contract/sources/coin.move` (45 lines)
-- `challenge-2/coin/ui/src/app/HomePage.tsx` (218 lines)
-- `challenge-2/coin/README.md` (691 lines)
-- `challenge-2/coin/ui/README.md` (310 lines)
 
 **Start Here:**
 📖 [challenge-2/coin/README.md](./challenge-2/coin/README.md)
@@ -191,12 +180,6 @@ NFT platform dengan:
 - ✅ Unique object model
 - ✅ NFT metadata best practices
 - ✅ Image URL handling
-
-**Key Files:**
-- `challenge-3/nft/contract/sources/nft.move` (90 lines)
-- `challenge-3/nft/ui/src/app/HomePage.tsx` (282 lines)
-- `challenge-3/nft/README.md` (480 lines)
-- `challenge-3/nft/ui/README.md` (257 lines)
 
 **Start Here:**
 📖 [challenge-3/nft/README.md](./challenge-3/nft/README.md)
