@@ -38,6 +38,7 @@ mkdir -p counter/
 cd counter
 ```
 
+
 ## Step 2: Initialize Sui Move Package
 
 ```bash

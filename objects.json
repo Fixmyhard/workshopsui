@@ -1,0 +1,154 @@
+[
+  {
+    "data": {
+      "objectId": "0x2c77a618d433fce720598d1ba51e2586b4eb0e5cb9f52ec4e10160471836690f",
+      "version": "349181190",
+      "digest": "7VuM6Mi2Ac1x2Sc9H44Gr883a827SbJuWzBvCkpWrDW3",
+      "type": "0x2::coin::Coin<0x2::sui::SUI>",
+      "owner": {
+        "AddressOwner": "0x52cca17e5ab9f8eab9db8bde47b1743ea03e74022c9da5b0c90ab80fa18aa11c"
+      },
+      "previousTransaction": "594rX4ZUpcACfubkChtTfLM8mvwFquMNPG15yBPmWWwi",
+      "storageRebate": "988000",
+      "content": {
+        "dataType": "moveObject",
+        "type": "0x2::coin::Coin<0x2::sui::SUI>",
+        "hasPublicTransfer": true,
+        "fields": {
+          "balance": "946040096",
+          "id": {
+            "id": "0x2c77a618d433fce720598d1ba51e2586b4eb0e5cb9f52ec4e10160471836690f"
+          }
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "objectId": "0x3d6a1111bf2a5fdec42f0f3701e97c7181f6a1016882bccb7062c7be45f66cff",
+      "version": "349181190",
+      "digest": "D8jsYVeMUCQ5iDPAx14fLfy5yCuJN9zsps9BYMAQRM1N",
+      "type": "0x52ed02741120834d6a5d927425888c648bb61e03ce68af30ce41a047bbddd554::counter_module::CounterObject",
+      "owner": {
+        "AddressOwner": "0x52cca17e5ab9f8eab9db8bde47b1743ea03e74022c9da5b0c90ab80fa18aa11c"
+      },
+      "previousTransaction": "594rX4ZUpcACfubkChtTfLM8mvwFquMNPG15yBPmWWwi",
+      "storageRebate": "1459200",
+      "content": {
+        "dataType": "moveObject",
+        "type": "0x52ed02741120834d6a5d927425888c648bb61e03ce68af30ce41a047bbddd554::counter_module::CounterObject",
+        "hasPublicTransfer": true,
+        "fields": {
+          "id": {
+            "id": "0x3d6a1111bf2a5fdec42f0f3701e97c7181f6a1016882bccb7062c7be45f66cff"
+          },
+          "value": "0"
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "objectId": "0x5e41d91b5174fa053752625a591c8aebd548e86e0372541b91d3d8ff778cfaa6",
+      "version": "349181182",
+      "digest": "EXqbiqDvz8Ct7KE1QpKFbthKbczgfMvv1gLJZwPH9vmj",
+      "type": "0x2::package::UpgradeCap",
+      "owner": {
+        "AddressOwner": "0x52cca17e5ab9f8eab9db8bde47b1743ea03e74022c9da5b0c90ab80fa18aa11c"
+      },
+      "previousTransaction": "2kjQaDHmzNkeK2neXpNbiwukMYiFqQB52TmmAguLuyo8",
+      "storageRebate": "1634000",
+      "content": {
+        "dataType": "moveObject",
+        "type": "0x2::package::UpgradeCap",
+        "hasPublicTransfer": true,
+        "fields": {
+          "id": {
+            "id": "0x5e41d91b5174fa053752625a591c8aebd548e86e0372541b91d3d8ff778cfaa6"
+          },
+          "package": "0xabc20888a56a4b4d4edf4041520805db9b46cc5d7fab1cff27595f474f8a7a86",
+          "policy": 0,
+          "version": "1"
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "objectId": "0x8af2178eebc32e7e22c27644ea5fb9022fa0f43116308ea3ee0a0b683d4072bc",
+      "version": "349181180",
+      "digest": "3f9Wmb4nr9EcLNqL8hrHVCU5FE6Faw2KKYeWS45ZBjUe",
+      "type": "0x2::package::UpgradeCap",
+      "owner": {
+        "AddressOwner": "0x52cca17e5ab9f8eab9db8bde47b1743ea03e74022c9da5b0c90ab80fa18aa11c"
+      },
+      "previousTransaction": "GTxHNELFuDWgmyBoej3VeC9RxKLgCjg3ovXuLsTL2eoG",
+      "storageRebate": "1634000",
+      "content": {
+        "dataType": "moveObject",
+        "type": "0x2::package::UpgradeCap",
+        "hasPublicTransfer": true,
+        "fields": {
+          "id": {
+            "id": "0x8af2178eebc32e7e22c27644ea5fb9022fa0f43116308ea3ee0a0b683d4072bc"
+          },
+          "package": "0x25c5a165b7f849c09f2ed289b49a524f3742c280b3832a522d1330c6f7e91b2d",
+          "policy": 0,
+          "version": "1"
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "objectId": "0xf3e206571337e4d849d374a01162e7edae7594f9723de463bcfa8b6d8f821621",
+      "version": "349181179",
+      "digest": "3Mt51Sve6S3hXwv1cbznGKsifQAAUwgyWbFnshtroXCX",
+      "type": "0x2::package::UpgradeCap",
+      "owner": {
+        "AddressOwner": "0x52cca17e5ab9f8eab9db8bde47b1743ea03e74022c9da5b0c90ab80fa18aa11c"
+      },
+      "previousTransaction": "FWLqLJtM4xgZ25eXPkroTEUG3eiDQViFxWtyehL8ArXw",
+      "storageRebate": "1634000",
+      "content": {
+        "dataType": "moveObject",
+        "type": "0x2::package::UpgradeCap",
+        "hasPublicTransfer": true,
+        "fields": {
+          "id": {
+            "id": "0xf3e206571337e4d849d374a01162e7edae7594f9723de463bcfa8b6d8f821621"
+          },
+          "package": "0x199b94ae2a59787137d7dd5c9bbd7561987109854a062bdeab76debb27cf6b12",
+          "policy": 0,
+          "version": "1"
+        }
+      }
+    }
+  },
+  {
+    "data": {
+      "objectId": "0xff0dc41d8db9ee4092e49470b64d68fa8c0ce5f1288eb5e488c061b248ce1b53",
+      "version": "349181181",
+      "digest": "GHHaRk5neKFdyrP9g5mKt2csxydaXxE1JaxLNhcwaQCm",
+      "type": "0x2::package::UpgradeCap",
+      "owner": {
+        "AddressOwner": "0x52cca17e5ab9f8eab9db8bde47b1743ea03e74022c9da5b0c90ab80fa18aa11c"
+      },
+      "previousTransaction": "3ftnsjW62ADomT6fVX5hxBVbXLPdm8AhC8ACtyXRqTB1",
+      "storageRebate": "1634000",
+      "content": {
+        "dataType": "moveObject",
+        "type": "0x2::package::UpgradeCap",
+        "hasPublicTransfer": true,
+        "fields": {
+          "id": {
+            "id": "0xff0dc41d8db9ee4092e49470b64d68fa8c0ce5f1288eb5e488c061b248ce1b53"
+          },
+          "package": "0x52ed02741120834d6a5d927425888c648bb61e03ce68af30ce41a047bbddd554",
+          "policy": 0,
+          "version": "1"
+        }
+      }
+    }
+  }
+]
