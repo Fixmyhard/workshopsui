@@ -250,14 +250,13 @@ sui client publish
 ╭─────────────────────────────────────────────────────╮
 │ Published Objects                                   │
 ├─────────────────────────────────────────────────────┤
-│ PackageID: 0xabcd1234...                            │  ← Copy ini
+│ PackageID: 0x0b0d55b51dfcee19c2d942a7e7c37408369097ceeedb5fe62ff632b22b15cf72                          │  ← Copy ini
 ╰─────────────────────────────────────────────────────╯
 ```
 
 Dari output, catat:
 
-1. **Package ID**: `0xabcd1234...`
-
+1. **Package ID**: `0x0b0d55b51dfcee19c2d942a7e7c37408369097ceeedb5fe62ff632b22b15cf72`
 **Copy Package ID ke notepad/notes!**
 
 ---
@@ -268,11 +267,7 @@ Dari output, catat:
 
 ```bash
 # Mint NFT dengan data
-sui client call \
-  --package <PACKAGE_ID> \
-  --module nft_module \
-  --function mint \
-  --args \
+sui client call --package 0x0b0d55b51dfcee19c2d942a7e7c37408369097ceeedb5fe62ff632b22b15cf72 --module nft_module --function mint --args \
     "Name of the NFT" \
     "Description of the NFT" \
     "https://picsum.photos/400/400"
@@ -319,8 +314,8 @@ sui client call \
   --module nft_module \
   --function mint \
   --args \
-    "Name of the NFT" \
-    "Description of the NFT" \
+    "apani" \
+    "" \
     "https://picsum.photos/400/400"
 
 # NFT #2
@@ -334,14 +329,7 @@ sui client call \
     "https://picsum.photos/400/400"
 
 # NFT #3
-sui client call \
-  --package <PACKAGE_ID> \
-  --module nft_module \
-  --function mint \
-  --args \
-    "Name of the NFT" \
-    "Description of the NFT" \
-    "https://picsum.photos/400/400"
+sui client call --package 0x0b0d55b51dfcee19c2d942a7e7c37408369097ceeedb5fe62ff632b22b15cf72 --module nft_module --function mint --args "pohonsalju100" "putihugak" "https://picsum.photos/400/900"
 ```
 
 ### 6.4 List All Your NFTs
@@ -362,11 +350,7 @@ sui client call \
 
 ```bash
 # Burn/Destroy NFT (permanent!)
-sui client call \
-  --package <PACKAGE_ID> \
-  --module nft_module \
-  --function burn \
-  --args <NFT_OBJECT_ID>
+sui client call --package 0x0b0d55b51dfcee19c2d942a7e7c37408369097ceeedb5fe62ff632b22b15cf72 --module nft_module --function burn --args 0x0b0d55b51dfcee19c2d942a7e7c37408369097ceeedb5fe62ff632b22b15cf72::nft_module::NFT
 ```
 
 ⚠️ **Warning:** Burning permanent! NFT tidak bisa di-recover.
@@ -375,9 +359,7 @@ sui client call \
 
 ```bash
 # Transfer NFT ke address lain
-sui client transfer \
-  --object-id <NFT_OBJECT_ID> \
-  --to <RECIPIENT_ADDRESS>
+sui client transfer --object-id 0x30fd216493ee23904fc8ad46a9fb7d088a9a71ea96ec6cd1e4d0204189b245de --to 0x85e31655745e0e720b78120d399e883e35612df6d150359e7d8e51e52eca00b1
 ```
 
 **Contoh recipient address:** Second wallet / teman di sebelah!
