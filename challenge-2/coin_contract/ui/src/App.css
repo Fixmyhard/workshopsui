@@ -1,0 +1,589 @@
+/* ========================================
+   🪙 GAMEFI PIXEL UI - COIN APP STYLES
+   MORA Coin Wallet
+   ======================================== */
+
+/* ========================================
+   MAIN CONTAINER
+   ======================================== */
+.gamefi-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-6);
+  overflow: hidden;
+}
+
+/* ========================================
+   PARTICLE BACKGROUND
+   ======================================== */
+.particle-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  bottom: -20px;
+  image-rendering: pixelated;
+  animation: particleFloat linear infinite;
+}
+
+/* ========================================
+   HEADER
+   ======================================== */
+.pixel-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4) var(--space-6);
+  background: rgba(10, 10, 15, 0.9);
+  border-bottom: var(--border-thin) var(--color-warning);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.header-logo .coin-logo {
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px rgba(255, 170, 0, 0.5));
+}
+
+.header-brand {
+  font-size: 0.75rem;
+  color: var(--color-warning);
+  letter-spacing: 2px;
+}
+
+/* ========================================
+   MAIN GAME PANEL
+   ======================================== */
+.game-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-10) var(--space-8);
+  margin-top: var(--space-16);
+  background: rgba(26, 26, 46, 0.8);
+  border: var(--border-pixel) var(--color-warning);
+  backdrop-filter: blur(20px);
+  position: relative;
+  min-width: 380px;
+  max-width: 550px;
+  width: 100%;
+  
+  /* Pixel corners */
+  clip-path: polygon(
+    0 8px, 8px 8px, 8px 0,
+    calc(100% - 8px) 0, calc(100% - 8px) 8px, 100% 8px,
+    100% calc(100% - 8px), calc(100% - 8px) calc(100% - 8px), calc(100% - 8px) 100%,
+    8px 100%, 8px calc(100% - 8px), 0 calc(100% - 8px)
+  );
+}
+
+/* Corner decorations */
+.game-panel::before,
+.game-panel::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: var(--border-thin) var(--color-warning);
+}
+
+.game-panel::before {
+  top: 16px;
+  left: 16px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.game-panel::after {
+  bottom: 16px;
+  right: 16px;
+  border-left: none;
+  border-top: none;
+}
+
+/* ========================================
+   NEON TITLE
+   ======================================== */
+.neon-title {
+  font-size: 1.75rem;
+  color: var(--color-warning);
+  text-align: center;
+  animation: neonPulseGold 2s ease-in-out infinite;
+  letter-spacing: 6px;
+}
+
+@keyframes neonPulseGold {
+  0%, 100% {
+    text-shadow: 
+      0 0 5px var(--color-warning),
+      0 0 10px var(--color-warning),
+      0 0 20px rgba(255, 170, 0, 0.5);
+    filter: brightness(1);
+  }
+  50% {
+    text-shadow: 
+      0 0 10px var(--color-warning),
+      0 0 20px var(--color-warning),
+      0 0 40px rgba(255, 170, 0, 0.5),
+      0 0 60px rgba(255, 170, 0, 0.3);
+    filter: brightness(1.2);
+  }
+}
+
+.neon-subtitle {
+  font-size: 0.5rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  margin-top: calc(-1 * var(--space-2));
+  letter-spacing: 3px;
+}
+
+/* ========================================
+   BALANCE DISPLAY
+   ======================================== */
+.balance-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-10);
+  background: var(--color-bg-dark);
+  border: var(--border-pixel) var(--color-warning);
+  position: relative;
+  min-width: 280px;
+  
+  /* Inner glow */
+  box-shadow: 
+    inset 0 0 30px rgba(255, 170, 0, 0.1),
+    0 0 20px rgba(255, 170, 0, 0.3);
+}
+
+.balance-label {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-bg-card);
+  padding: var(--space-1) var(--space-3);
+  font-size: 0.5rem;
+  color: var(--color-warning);
+  border: var(--border-thin) var(--color-warning);
+  letter-spacing: 2px;
+}
+
+.balance-value {
+  font-size: 2.5rem;
+  color: var(--color-warning);
+  font-family: var(--font-pixel);
+  text-shadow: 0 0 20px rgba(255, 170, 0, 0.5);
+  animation: pixelFlicker 4s steps(1) infinite;
+}
+
+.balance-symbol {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  letter-spacing: 4px;
+}
+
+.balance-value.bounce {
+  animation: counterBounce 0.3s ease-out;
+}
+
+/* ========================================
+   COIN INFO CARD
+   ======================================== */
+.coin-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-4);
+  background: rgba(0, 0, 0, 0.3);
+  border: var(--border-thin) var(--color-bg-card);
+}
+
+.coin-info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2);
+}
+
+.coin-info-label {
+  font-size: 0.5rem;
+  color: var(--color-text-muted);
+  letter-spacing: 1px;
+}
+
+.coin-info-value {
+  font-size: 0.625rem;
+  color: var(--color-text-primary);
+}
+
+/* ========================================
+   ACTION BUTTONS
+   ======================================== */
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  justify-content: center;
+  width: 100%;
+}
+
+.action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  width: 100px;
+  height: 80px;
+  font-size: 0.5rem;
+  font-family: var(--font-pixel);
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.action-btn.mint {
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+.action-btn.mint:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.6);
+  background: rgba(0, 255, 136, 0.1);
+}
+
+.action-btn.burn {
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+.action-btn.burn:hover {
+  box-shadow: 0 0 20px rgba(255, 68, 68, 0.6);
+  background: rgba(255, 68, 68, 0.1);
+}
+
+.action-btn.transfer {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.action-btn.transfer:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.6);
+  background: rgba(0, 255, 255, 0.1);
+}
+
+.action-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* ========================================
+   MINT INPUT
+   ======================================== */
+.mint-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-4);
+  background: rgba(0, 0, 0, 0.3);
+  border: var(--border-thin) var(--color-success);
+}
+
+.mint-input-label {
+  font-size: 0.5rem;
+  color: var(--color-success);
+  letter-spacing: 2px;
+}
+
+.mint-input-row {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.mint-input {
+  flex: 1;
+  padding: var(--space-3);
+  font-family: var(--font-pixel);
+  font-size: 1rem;
+  background: var(--color-bg-dark);
+  border: var(--border-thin) var(--color-success);
+  color: var(--color-text-primary);
+  text-align: center;
+}
+
+.mint-input:focus {
+  outline: none;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.mint-submit-btn {
+  padding: var(--space-3) var(--space-4);
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+.mint-submit-btn:hover {
+  background: rgba(0, 255, 136, 0.2);
+}
+
+/* ========================================
+   STATUS MESSAGES
+   ======================================== */
+.status-message {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  font-size: 0.5rem;
+  border-radius: 0;
+  border: var(--border-thin);
+}
+
+.status-message.info {
+  background: rgba(0, 255, 255, 0.1);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.status-message.success {
+  background: rgba(0, 255, 136, 0.1);
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+.status-message.error {
+  background: rgba(255, 68, 68, 0.1);
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+.pixel-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: var(--space-3) var(--space-6);
+  background: rgba(10, 10, 15, 0.9);
+  border-top: var(--border-thin) var(--color-bg-card);
+  text-align: center;
+  font-size: 0.5rem;
+  color: var(--color-text-muted);
+  letter-spacing: 2px;
+  backdrop-filter: blur(10px);
+}
+
+.pixel-footer a {
+  color: var(--color-warning);
+}
+
+/* ========================================
+   CONNECT PROMPT
+   ======================================== */
+.connect-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-6);
+  text-align: center;
+}
+
+.connect-prompt .prompt-icon {
+  animation: float 2s ease-in-out infinite;
+}
+
+.connect-prompt p {
+  font-size: 0.625rem;
+  color: var(--color-text-muted);
+  max-width: 280px;
+}
+
+/* ========================================
+   LOADING STATE
+   ======================================== */
+.loading-dots {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.loading-dots span {
+  width: 8px;
+  height: 8px;
+  background: var(--color-warning);
+  animation: loadingPulse 1s ease-in-out infinite;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes loadingPulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 768px) {
+  .gamefi-container {
+    padding: var(--space-4);
+  }
+  
+  .game-panel {
+    padding: var(--space-6) var(--space-4);
+    margin-top: var(--space-12);
+    min-width: unset;
+    width: calc(100% - 32px);
+  }
+  
+  .neon-title {
+    font-size: 1.25rem;
+  }
+  
+  .balance-value {
+    font-size: 2rem;
+  }
+  
+  .action-btn {
+    width: 80px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .neon-title {
+    font-size: 1rem;
+  }
+  
+  .balance-value {
+    font-size: 1.75rem;
+  }
+  
+  .action-btn {
+    width: 70px;
+    height: 60px;
+  }
+  
+  .coin-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+.fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scale-in {
+  animation: scaleIn 0.3s ease-out forwards;
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ========================================
+   CORNER DECORATIONS
+   ======================================== */
+.corner-deco {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+}
+
+.corner-deco.top-left {
+  top: 0;
+  left: 0;
+  border-top: var(--border-pixel) var(--color-warning);
+  border-left: var(--border-pixel) var(--color-warning);
+  opacity: 0.5;
+}
+
+.corner-deco.top-right {
+  top: 0;
+  right: 0;
+  border-top: var(--border-pixel) var(--color-warning);
+  border-right: var(--border-pixel) var(--color-warning);
+  opacity: 0.5;
+}
+
+.corner-deco.bottom-left {
+  bottom: 0;
+  left: 0;
+  border-bottom: var(--border-pixel) var(--color-warning);
+  border-left: var(--border-pixel) var(--color-warning);
+  opacity: 0.5;
+}
+
+.corner-deco.bottom-right {
+  bottom: 0;
+  right: 0;
+  border-bottom: var(--border-pixel) var(--color-warning);
+  border-right: var(--border-pixel) var(--color-warning);
+  opacity: 0.5;
+}
