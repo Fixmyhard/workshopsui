@@ -177,7 +177,7 @@ public struct NFT has key, store {
 - `id`: Unique identifier (setiap NFT berbeda)
 - `name`: Nama NFT
 - `description`: Deskripsi NFT
-- `image_url`: URL gambar NFT (bisa IPFS/HTTP)
+- `image_url`: URL gambar NFT (bisa /HTTP)
 - `creator`: Address pembuat NFT
 
 **Abilities:**
